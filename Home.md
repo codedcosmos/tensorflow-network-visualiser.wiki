@@ -104,3 +104,11 @@ Compacts large numbers of neurons for a layer into only a couple and a number sh
 Padding between neurons. 1 means they will be packed without any gaps and 0.5 means the gap is the size of the neuron.
 
 `set_neuron_gap(gap_size)`
+
+
+**RGB Colour**
+
+Enables extra colours in rendering of frames. Makes it easier to distinguish changes in network.
+
+`enable_rgb_colour()`
+`disable_rgb_colour()`
